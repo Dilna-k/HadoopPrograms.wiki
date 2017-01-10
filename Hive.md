@@ -32,7 +32,7 @@ Change the properties
 
     `<name>hive.exec.scratchdir</name>   `
 
-    `<value>**/tmp/hive**</value>   `
+    `<value>/tmp/hive</value>   `
 
     `<description>HDFS root scratch dir for Hive jobs which gets created with write all (733) permission. For each connecting user, an HDFS scratch dir: ${hive.exec.scratchdir}/&lt;username&gt; is created, with ${hive.scratch.dir.permission}.</description>   `
 
@@ -42,7 +42,7 @@ Change the properties
 
     `<name>hive.exec.local.scratchdir</name>   `
 
-    `<value>**/usr/local/hive/iotmp**</value>   `
+    `<value>/usr/local/hive/iotmp</value>   `
 
     `<description>Local scratch space for Hive jobs</description>   `
 
@@ -52,7 +52,7 @@ Change the properties
 
     `<name>hive.downloaded.resources.dir</name>   `
 
-    `<value>**/usr/local/hive/iotmp**</value>   `
+    `<value>/usr/local/hive/iotmp</value>   `
 
     `<description>Temporary local directory for added resources in the remote file system.</description>   `
 
@@ -62,7 +62,7 @@ Change the properties
 
    `<name>hive.querylog.location</name>   `
 
-    `<value>**/usr/local/hive/iotmp**</value>  `
+    `<value>/usr/local/hive/iotmp</value>  `
 
     `<description>Location of Hive run time structured log file</description>`
 
@@ -71,7 +71,7 @@ Change the properties
 `<property>  `
     `<name>javax.jdo.option.ConnectionURL</name>   `
 
-    `<value>**jdbc:derby:;databaseName=/usr/local/hive/metastore_db;create=true**</value>   `
+    `<value>jdbc:derby:;databaseName=/usr/local/hive/metastore_db;create=true</value>   `
 
     `<description>JDBC connect string for a JDBC metastore</description>   `
 
