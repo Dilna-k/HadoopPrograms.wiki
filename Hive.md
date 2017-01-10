@@ -56,7 +56,7 @@ Change the properties
   </property>  
 
  **nano hive-env.sh**   
-      export HADOOP_USER_CLASSPATH_FIRST=true   
+      **export HADOOP_USER_CLASSPATH_FIRST=true**   
   **hive**   
   (Installation complete and we get)   
   hive>
