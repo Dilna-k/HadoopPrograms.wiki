@@ -58,17 +58,17 @@ Change the properties
 
   `</property>`
 
-`<property>`
+ `<property>`
 
-   `<name>hive.querylog.location</name>`
+    `<name>hive.querylog.location</name>`
 
     `<value>/usr/local/hive/iotmp</value>  `
 
     `<description>Location of Hive run time structured log file</description>`
 
- `</property>`
+  `</property>`
 
-`<property>`
+  `<property>`
 
     `<name>javax.jdo.option.ConnectionURL</name>   `
 
