@@ -70,8 +70,9 @@ Change the properties
 
   `<property>`
 
-    `<name>javax.jdo.option.ConnectionURL</name>   `
-     `<value>jdbc:derby:;databaseName=/usr/local/hive/metastore_db;create=true</value>   `
+    `<name>javax.jdo.option.ConnectionURL</name>`
+
+    `<value>jdbc:derby:;databaseName=/usr/local/hive/metastore_db;create=true</value>`
 
     `<description>JDBC connect string for a JDBC metastore</description>   `
 
